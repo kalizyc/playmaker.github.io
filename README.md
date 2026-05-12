@@ -1,4 +1,4 @@
-# Blog Title :link: https://kalizyc.github.io/playmaker.github.io 
+# Blog Title :link: https://kalizyc.github.io/
 ### :page_facing_up: [1](https://kalizyc.github.io/playmaker.github.io/tag.html) 
 ### :speech_balloon: 0 
 ### :hibiscus: 5 
